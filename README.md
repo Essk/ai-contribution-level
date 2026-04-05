@@ -1,5 +1,7 @@
 # AI Contribution Level
 
+[![AI Contribution](https://raw.githubusercontent.com/Essk/ai-contribution-level/main/badges/level-4.svg)](https://github.com/Essk/ai-contribution-level)
+
 A simple badge to indicate how much AI was involved in creating a project's code.
 
 This is a per-repo, self-reported badge. There is no backend, no verification, and no judgment implied — just transparency.
